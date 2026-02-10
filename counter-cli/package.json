@@ -15,7 +15,8 @@
       "default": "./dist/index.js"
     }
   },
-  "scripts": {      
+  "scripts": {  
+    "deploy": "node --experimental-specifier-resolution=node --loader ts-node/esm src/deploy.ts",    
     "test-undeployed": "vitest run counter.test.ts",  
     "test-preview": "RUN_ENV_TESTS=true TEST_ENV=preview vitest run counter.test.ts",
     "tui-undeployed": "node --experimental-specifier-resolution=node --loader ts-node/esm src/tui_standalone.ts",     
